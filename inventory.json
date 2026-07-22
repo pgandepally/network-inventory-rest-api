@@ -1,0 +1,5 @@
+[
+  {"hostname": "core-sw01", "ip": "10.10.10.1", "vendor": "cisco_ios", "site": "HQ"},
+  {"hostname": "edge-rtr01", "ip": "10.10.10.2", "vendor": "cisco_ios", "site": "HQ"},
+  {"hostname": "branch-sw01", "ip": "10.20.10.1", "vendor": "arista_eos", "site": "Branch-1"}
+]
